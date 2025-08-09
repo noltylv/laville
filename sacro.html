@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sacro | La’Ville</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="fondo-sacro">
+  <header class="header">
+    <a href="laville.html" class="logo">La’Ville</a>
+    <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="laville.html">Inicio</a></li>
+      
+      <li class="dropdown">
+        <a href="#" class="nav-link">colecciones</a>
+        <ul class="dropdown-menu">
+           <li><a href="coleccion.html">5t0 Aniversario</a></li>
+             <li><a href="lvsport.html">LV’ Sport</a></li>
+          <li><a href="sacro.html">Sacro</a></li>
+        </ul>
+      </li>
+      <li><a href="le-cercle.html">Le Cercle</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  </header>
+
+  <section class="producto-detalle fondo-sacro">
+    <div class="galeria-carousel">
+      <div class="carousel-container">
+        <img src="img/sacro1.JPEG" class="active" alt="Sacro 1">
+        <img src="img/sacro2.JPEG" alt="Sacro 2">
+        <img src="img/sacro3.JPEG" alt="Sacro 3">
+        <img src="img/sacro 4.JPEG" alt="Sacro 4">
+      </div>
+    </div>
+
+    <div class="info-producto">
+      <h1>SACRO VOL.1</h1>
+
+      <div class="descripcion-transparente">
+        <p class="descripcion">
+        <br> SACRO es una interpretación contemporánea de lo divino, donde la estética religiosa se entrelaza con el streetwear de alta gama. Inspirada en la arquitectura sagrada, esta colección transforma símbolos clásicos en declaraciones visuales actuales.
+
+<br>Su pieza icónica: una polera oversize marrón tierra con un estampado en la espalda que retrata el techo abovedado de una iglesia, como una obra de arte textil que honra lo espiritual desde lo urbano.
+
+<br>Más que una prenda, SACRO fue un rito. Una colección que convirtió el vestir en liturgia y la moda en contemplación.
+        </p>
+      </div>
+
+      <p class="precio agotado">AGOTADO</p>
+
+      <div class="tallas">
+        <p><strong>Talla disponible:</strong> M</p>
+      </div>
+
+      <a href="https://wa.me/56912345678?text=Hola%20La'Ville%2C%20quiero%20consultar%20por%20Sacro" class="btn" target="_blank">
+        Consultar por esta prenda
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <p>&copy; 2025 La'Ville. Todos los derechos reservados.</p>
+  <div class="contacto-footer">
+    <h3>Contacto</h3>
+    <ul>
+      <li><a href="mailto:laville.fdesing@gmail.com">laville.fdesing@gmail.com</a></li>
+      <li><a href="https://wa.me/56935205097?text=Hola%20La'Ville%2C%20quiero%20consultar%20por%20[crop top lv'sport]">+56 9 3520 5097</a></li>
+      <li><a href="https://www.instagram.com/laville_design/">instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+  <script>
+    const carousels = document.querySelectorAll('.carousel-container');
+    carousels.forEach(carousel => {
+      const images = carousel.querySelectorAll('img');
+      let index = 0;
+      setInterval(() => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

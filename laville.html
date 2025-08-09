@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La’Ville | Donde el vestir es arte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+  <a href="laville.html" class="logo">La’Ville</a>
+  <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="laville.html">Inicio</a></li>
+      
+      <li class="dropdown">
+        <a href="#" class="nav-link">colecciones</a>
+        <ul class="dropdown-menu">
+           <li><a href="coleccion.html">5t0 Aniversario</a></li>
+             <li><a href="lvsport.html">LV’ Sport</a></li>
+          <li><a href="sacro.html">Sacro</a></li>
+        </ul>
+      </li>
+      <li><a href="laville.html#le-cercle">Le Cercle</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Donde el vestir es un arte</h1>
+      <p>Diseño, distinción y elegancia sin concesiones.</p>
+      <a href="coleccion.html" class="btn">Descubrir nueva colección</a>
+
+    </div>
+  </section>
+
+  <section class="nosotros-section">
+  <div class="nosotros-contenido">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+      La’Ville nace desde la convicción de que el vestir no es moda: es una postura ante el mundo.
+      <br><br>
+      Inspirada en la elegancia heredada del viejo mundo y el espíritu rebelde de la juventud moderna, nuestra marca desafía los cánones para elevar lo cotidiano en arte.
+      <br><br>
+      Cada prenda está diseñada como una declaración. Un grito sutil. Un gesto de distinción para quienes comprenden que el verdadero lujo es cultural.
+    </p>
+  </div>
+</section>
+
+
+  <section class="catalogo-home">
+  <h2 class="titulo-seccion">EDICIONES LIMITADAS</h2>
+  <div class="grid-productos">
+    <div class="producto">
+      <div class="carousel">
+       <img src="img/sacro1.JPEG" class="active" alt="SACRO">
+       <img src="img/sacro2.JPEG" alt="Polerón 2">
+       <img src="img/sacro3.JPEG" alt="Polerón 3">
+       <img src="img/sacro 4.JPEG" alt="Polerón 2">
+       <img src="img/sacro5.JPEG" alt="Polerón 3">
+     </div>
+        <h3>sacro</h3>
+        <p class="precio agotado">SOLD UP</p>
+        <a href="sacro.html" class="btn">Ver detalle</a>
+    </div>
+
+     <div class="producto">
+       <div class="carousel">
+        <img src="img/sport1.JPG" class="active" alt="sport">
+        <img src="img/sport2.JPG" alt="crop top 2">
+        <img src="img/sport3.JPG" alt="Polerón 3">
+        <img src="img/sport4.JPG" alt="Polerón 2">
+     </div>
+  <h3>LV' sport dama</h3>
+  <p class="precio">$17,000</p>
+  <a href="lvsport.html" class="btn">Ver detalle</a>
+</div>
+
+<div class="producto">
+  <div class="carousel">
+    <img src="img/poleron negro1.JPG" class="active" alt="sport">
+    <img src="img/pleron negro2.jpg " alt="poleron 2">
+    
+  </div>
+  <h3>Polerón</h3>
+  <p class="precio">$22,000</p>
+  <a href="poleron.html" class="btn">Ver detalle</a>
+</div>
+
+    <!-- Agrega más productos aquí -->
+    
+  </div>
+</section>
+
+
+<section id="le-cercle" class="le-cercle">
+  <div class="contenido-le-cercle">
+    <h2>LE CERCLE</h2>
+    <p>Una membresía privada para quienes entienden el vestir como un arte. Accede a colecciones exclusivas, eventos privados y privilegios únicos.</p>
+    <a href="le-cercle.html" class="btn-cercle">Postúlate</a>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2025 La'Ville. Todos los derechos reservados.</p>
+  <div class="contacto-footer">
+    <h3>Contacto</h3>
+    <ul>
+      <li><a href="mailto:laville.fdesing@gmail.com">laville.fdesing@gmail.com</a></li>
+      <li><a href="https://wa.me/56935205097?text=Hola%20La'Ville%2C%20quiero%20consultar%20por%20[crop top lv'sport]">+56 9 3520 5097</a></li>
+      <li><a href="https://www.instagram.com/laville_design/">instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+  <script>
+  const carousels = document.querySelectorAll('.carousel');
+
+  carousels.forEach(carousel => {
+    let index = 0;
+    const images = carousel.querySelectorAll('img');
+    const total = images.length;
+
+    setInterval(() => {
+      images[index].classList.remove('active');
+      index = (index + 1) % total;
+      images[index].classList.add('active');
+    }, 3000); // Cambia cada 3 segundos
+  });
+</script>
+</body>
+</html>

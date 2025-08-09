@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LV sport | La’Ville</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="fondo-lvsport">
+
+
+  <header class="header">
+    <a href="laville.html" class="logo">La’Ville</a>
+    <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="laville.html">Inicio</a></li>
+      
+      <li class="dropdown">
+        <a href="#" class="nav-link">colecciones</a>
+        <ul class="dropdown-menu">
+           <li><a href="coleccion.html">5t0 Aniversario</a></li>
+             <li><a href="lvsport.html">LV’ Sport</a></li>
+          <li><a href="sacro.html">Sacro</a></li>
+        </ul>
+      </li>
+      <li><a href="le-cercle.html">Le Cercle</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <section class="producto-detalle fondo-[nombre]">
+    <div class="galeria-carousel">
+      <div class="carousel-container">
+        <img src="img/sportkaty1.PNG" class="active" alt="sport1">
+        <img src="img/sportkaty2.PNG" alt="[nombre imagen 2]">
+        <img src="img/sportkaty3.PNG" alt="[nombre imagen 3]">
+        <img src="img/sportkaty4.PNG" alt="[nombre imagen 2]">
+        <img src="img/sportkaty5.PNG" alt="[nombre imagen 3]">
+         <img src="img/sportkaty6.PNG" alt="[nombre imagen 3]">
+          <img src="img/sportkaty7.PNG" alt="[nombre imagen 3]">
+      </div>
+    </div>
+
+    <div class="info-producto">
+      <h1>LV'SPORT <br>women</br> </h1>
+
+      <div class="descripcion-transparente">
+        <p class="descripcion">
+  Inspirada en la estética refinada del club deportivo, el crop top LV Sport fusiona la herencia del tenis con la actitud contemporánea del streetwear.
+  <br><br>
+  Disponible versión crop, esta prenda desafía géneros y redefine el concepto de elegancia .
+  <br><br>
+  Confeccionada en algodón premium de alto gramaje, ofrece una textura suave, estructura firme y una caída impecable que acompaña el movimiento con naturalidad.
+  <br><br>
+  Presentada en una paleta sobria y sofisticada —negro absoluto, verde oliva, cada tono ha sido cuidadosamente seleccionado para proyectar un estilo que no necesita esfuerzo, solo presencia.
+</p>
+
+      </div>
+
+      <p class="precio">$ 17.000</p>
+
+      <div class="tallas">
+        <p><strong>Tallas disponibles:</strong> S / M / L</p>
+      </div>
+
+      <a href="https://wa.me/56935205097?text=Hola%20La'Ville%2C%20quiero%20consultar%20por%20[crop top lv'sport]" class="btn" target="_blank">
+        Consultar por esta prenda
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <p>&copy; 2025 La'Ville. Todos los derechos reservados.</p>
+  <div class="contacto-footer">
+    <h3>Contacto</h3>
+    <ul>
+      <li><a href="mailto:laville.fdesing@gmail.com">laville.fdesing@gmail.com</a></li>
+      <li><a href="https://wa.me/56935205097?text=Hola%20La'Ville%2C%20quiero%20consultar%20por%20[crop top lv'sport]">+56 9 3520 5097</a></li>
+      <li><a href="https://www.instagram.com/laville_design/">instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+  <script>
+    const carousels = document.querySelectorAll('.carousel-container');
+    carousels.forEach(carousel => {
+      const images = carousel.querySelectorAll('img');
+      let index = 0;
+      setInterval(() => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
